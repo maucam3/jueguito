@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797028053|11353874';
+const CACHE_VERSION = '1797029521|11618741';
 /** @type {string} */
 const CACHE_PREFIX = 'Cronopixel-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
